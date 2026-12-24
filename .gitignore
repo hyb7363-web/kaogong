@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+_count.txt
+_cache/
+
+# 考试程序编译产物与本地答题记录
+exam-app/out/
+exam-app/records.properties
+
+# IDE / 系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
